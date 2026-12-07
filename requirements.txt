@@ -5,3 +5,4 @@ scikit-learn==1.7.2
 plotly==7.1.0
 joblib==1.6.0
 ucimlrepo==0.0.7
+seaborn==0.13.2
